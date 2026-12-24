@@ -1,6 +1,6 @@
-# Meal Recipes – Flutter
+# Лабораториска вежба број 2
+# Meal Recipes – Flutter апликација за преглед на категории
 
-Flutter апликација за прегледување категории и рецепти преку TheMealDB API.
 
 ## Функционалности
 
@@ -10,33 +10,3 @@ Flutter апликација за прегледување категории и
 - Пребарување јадења преку TheMealDB `search.php` endpoint, ограничено на избраната категорија.
 - Детали за рецепт: слика, состојки, инструкции и YouTube линк кога е достапен.
 - Рандом рецепт преку `random.php`.
-
-## Користени API endpoints
-
-- `categories.php`
-- `filter.php?c={category}`
-- `search.php?s={query}`
-- `lookup.php?i={id}`
-- `random.php`
-
-## Структура
-
-```text
-lib/
-  models/
-  screens/
-  services/
-  widgets/
-  main.dart
-```
-
-## Стартување
-
-Потребно е да имате инсталирано Flutter SDK.
-
-```bash
-flutter pub get
-flutter run
-```
-
-Апликацијата користи јавен API од [TheMealDB](https://www.themealdb.com/api.php).
